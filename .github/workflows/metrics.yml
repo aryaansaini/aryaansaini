@@ -1,42 +1,41 @@
-name: GitHub Metrics
+name: Update profile card
 
 on:
   schedule:
     - cron: "0 */6 * * *"   # every 6 hours
-  workflow_dispatch:         # manual run button in the Actions tab
+  workflow_dispatch:         # manual "Run workflow" button
   push:
     branches: [main]
+    paths:
+      - generate_card.py
+      - .github/workflows/metrics.yml
 
 permissions:
   contents: write
 
 concurrency:
-  group: metrics
+  group: profile-card
   cancel-in-progress: true
 
 jobs:
-  github-metrics:
+  card:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - name: Generate main stats card
-        uses: lowlighter/metrics@latest
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
         with:
-          token: ${{ secrets.METRICS_TOKEN }}
-          user: aryaansaini
-          template: classic
-          filename: github-metrics.svg
-          output_action: commit
-          committer_branch: main
-          committer_message: "chore: update github metrics [skip ci]"
-          base: header, activity, community, repositories, metadata
-          base_indepth: yes
-          repositories_affiliations: owner, collaborator, organization_member
-          config_timezone: Asia/Kolkata
-          plugin_languages: yes
-          plugin_languages_sections: most-used
-          plugin_languages_details: bytes-size, percentage
-          plugin_isocalendar: yes
-          plugin_isocalendar_duration: full-year
-          plugin_achievements: no
-          # Include private repo activity (shown only as counts, no repo names)
-          commits_authoring: aryaansaini
+          python-version: "3.12"
+
+      - name: Generate card
+        env:
+          GH_TOKEN: ${{ secrets.METRICS_TOKEN }}
+        run: python generate_card.py
+
+      - name: Commit card
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add github-metrics.svg
+          git diff --cached --quiet || (git commit -m "chore: update profile card [skip ci]" && git push)
