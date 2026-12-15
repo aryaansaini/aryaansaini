@@ -1,278 +1,308 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="648" viewBox="0 0 920 648" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="668" viewBox="0 0 920 668" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
 <title>Aryan Saini - GitHub profile card</title>
-<defs><clipPath id="av"><circle cx="52" cy="46" r="28"/></clipPath><clipPath id="lb"><rect x="24" y="308" width="432" height="10" rx="5"/></clipPath></defs>
-<rect x="0.5" y="0.5" width="919" height="647" rx="14" fill="#1a1b27" stroke="#2f334d"/>
-<image href="data:image/png;base64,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" x="24" y="18" width="56" height="56" clip-path="url(#av)"/>
-<circle cx="52" cy="46" r="28.5" fill="none" stroke="#7aa2f7" stroke-width="1.5"/>
-<text x="96" y="42" font-size="24" font-weight="700" fill="#7aa2f7">Aryan Saini</text>
-<text x="96" y="63" font-size="13" fill="#9aa5ce">@aryaansaini  |  Python, Django &amp; AI Agents</text>
-<text x="896" y="36" text-anchor="end" font-size="10" fill="#565f89">Joined 2023  |  2 followers</text>
-<text x="896" y="52" text-anchor="end" font-size="10" fill="#565f89">Updated 15 Dec 2026</text>
-<line x1="24" y1="90" x2="896" y2="90" stroke="#2f334d"/>
-<text x="24" y="114" font-size="11" font-weight="700" letter-spacing="1.6" fill="#bb9af7">ABOUT</text>
-<circle cx="28" cy="136" r="2.5" fill="#7aa2f7"/>
-<text x="40" y="140" font-size="13" fill="#c0caf5">B.Tech CSE, class of 2026</text>
-<circle cx="28" cy="159" r="2.5" fill="#7aa2f7"/>
-<text x="40" y="163" font-size="13" fill="#c0caf5">Building AI-powered multi-agent systems (Gemini, MCP)</text>
-<circle cx="28" cy="182" r="2.5" fill="#7aa2f7"/>
-<text x="40" y="186" font-size="13" fill="#c0caf5">3+ projects: Django, DRF, MySQL, OpenCV, Gemini API</text>
-<circle cx="28" cy="205" r="2.5" fill="#7aa2f7"/>
-<text x="40" y="209" font-size="13" fill="#c0caf5">Exploring Agentic AI, LLMs and Generative AI</text>
-<circle cx="28" cy="228" r="2.5" fill="#7aa2f7"/>
-<text x="40" y="232" font-size="13" fill="#c0caf5">Ask me about Python, Django, REST APIs, AI agents</text>
-<text x="24" y="266" font-size="12" font-style="italic" fill="#565f89">"I don&#x27;t just learn technologies, I build products with them."</text>
-<text x="480" y="114" font-size="11" font-weight="700" letter-spacing="1.6" fill="#bb9af7">STATS</text>
-<rect x="480" y="126" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="529" y="153" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">207</text>
-<text x="529" y="171" text-anchor="middle" font-size="10" fill="#565f89">Contributions (1y)</text>
-<rect x="586" y="126" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="635" y="153" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">164</text>
-<text x="635" y="171" text-anchor="middle" font-size="10" fill="#565f89">Commits</text>
-<rect x="692" y="126" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="741" y="153" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">28</text>
-<text x="741" y="171" text-anchor="middle" font-size="10" fill="#565f89">Pull requests</text>
-<rect x="798" y="126" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="847" y="153" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">2</text>
-<text x="847" y="171" text-anchor="middle" font-size="10" fill="#565f89">PR reviews</text>
-<rect x="480" y="192" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="529" y="219" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">15</text>
-<text x="529" y="237" text-anchor="middle" font-size="10" fill="#565f89">Repositories</text>
-<rect x="586" y="192" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="635" y="219" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">1</text>
-<text x="635" y="237" text-anchor="middle" font-size="10" fill="#565f89">Stars</text>
-<rect x="692" y="192" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="741" y="219" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">4d</text>
-<text x="741" y="237" text-anchor="middle" font-size="10" fill="#565f89">Current streak</text>
-<rect x="798" y="192" width="98" height="58" rx="8" fill="#24283b" stroke="#2f334d"/>
-<text x="847" y="219" text-anchor="middle" font-size="22" font-weight="700" fill="#c0caf5">16d</text>
-<text x="847" y="237" text-anchor="middle" font-size="10" fill="#565f89">Longest (1y)</text>
-<text x="24" y="296" font-size="11" font-weight="700" letter-spacing="1.6" fill="#bb9af7">TOP LANGUAGES</text>
-<g clip-path="url(#lb)">
-<rect x="24.0" y="308" width="238.8" height="10" fill="#3572A5"/>
-<rect x="262.3" y="308" width="85.2" height="10" fill="#DA5B0B"/>
-<rect x="347.0" y="308" width="52.0" height="10" fill="#e34c26"/>
-<rect x="398.5" y="308" width="48.5" height="10" fill="#f1e05a"/>
-<rect x="446.5" y="308" width="9.7" height="10" fill="#663399"/>
-<rect x="455.7" y="308" width="0.8" height="10" fill="#384d54"/>
+<defs>
+<linearGradient id="gname" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
+<linearGradient id="gbar" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7aa2f7"/><stop offset="0.5" stop-color="#bb9af7"/><stop offset="1" stop-color="#f7768e"/></linearGradient>
+<linearGradient id="gbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1b27"/><stop offset="1" stop-color="#14151f"/></linearGradient>
+<radialGradient id="glow1" cx="0.1" cy="0" r="0.6"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0.18"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></radialGradient>
+<radialGradient id="glow2" cx="0.95" cy="0" r="0.5"><stop offset="0" stop-color="#bb9af7" stop-opacity="0.16"/><stop offset="1" stop-color="#bb9af7" stop-opacity="0"/></radialGradient>
+<clipPath id="card"><rect width="920" height="668" rx="16"/></clipPath>
+<clipPath id="av"><circle cx="54" cy="46" r="27"/></clipPath>
+<clipPath id="lb"><rect x="44" y="322" width="392" height="10" rx="5"/></clipPath>
+</defs>
+<g clip-path="url(#card)">
+<rect width="920" height="668" fill="url(#gbg)"/><rect width="920" height="260" fill="url(#glow1)"/><rect width="920" height="260" fill="url(#glow2)"/>
+<rect width="920" height="4" fill="url(#gbar)"/>
 </g>
-<circle cx="29" cy="338" r="5" fill="#3572A5"/>
-<text x="40" y="342" font-size="12" fill="#c0caf5">Python</text><text x="224" y="342" text-anchor="end" font-size="12" fill="#565f89">55.2%</text>
-<circle cx="245" cy="338" r="5" fill="#DA5B0B"/>
-<text x="256" y="342" font-size="12" fill="#c0caf5">Jupyter Notebook</text><text x="440" y="342" text-anchor="end" font-size="12" fill="#565f89">19.6%</text>
-<circle cx="29" cy="360" r="5" fill="#e34c26"/>
-<text x="40" y="364" font-size="12" fill="#c0caf5">HTML</text><text x="224" y="364" text-anchor="end" font-size="12" fill="#565f89">11.9%</text>
-<circle cx="245" cy="360" r="5" fill="#f1e05a"/>
-<text x="256" y="364" font-size="12" fill="#c0caf5">JavaScript</text><text x="440" y="364" text-anchor="end" font-size="12" fill="#565f89">11.1%</text>
-<circle cx="29" cy="382" r="5" fill="#663399"/>
-<text x="40" y="386" font-size="12" fill="#c0caf5">CSS</text><text x="224" y="386" text-anchor="end" font-size="12" fill="#565f89">2.1%</text>
-<circle cx="245" cy="382" r="5" fill="#384d54"/>
-<text x="256" y="386" font-size="12" fill="#c0caf5">Dockerfile</text><text x="440" y="386" text-anchor="end" font-size="12" fill="#565f89">0.1%</text>
-<text x="24" y="428" font-size="26" font-weight="700" fill="#c0caf5">25</text>
-<text x="68" y="428" font-size="12" fill="#9aa5ce">contributions in the last 30 days</text>
-<text x="480" y="296" font-size="11" font-weight="700" letter-spacing="1.6" fill="#bb9af7">ACTIVITY (LAST 20 WEEKS)</text>
-<rect x="480" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="480" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="480" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="480" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="480" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="480" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="480" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="501" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="501" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="501" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="501" y="365" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="501" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="501" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="501" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="522" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="522" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="522" y="346" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="522" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="522" y="384" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="522" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="522" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="543" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="543" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="543" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="543" y="365" width="17" height="17" rx="3" fill="#3fb950"/>
-<rect x="543" y="384" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="543" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="543" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="564" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="564" y="327" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="564" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="564" y="365" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="564" y="384" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="564" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="564" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="585" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="585" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="585" y="346" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="585" y="365" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="585" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="585" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="585" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="606" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="606" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="606" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="606" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="606" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="606" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="606" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="627" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="627" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="627" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="627" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="627" y="384" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="627" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="627" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="648" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="648" y="327" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="648" y="346" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="648" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="648" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="648" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="648" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="669" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="669" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="669" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="669" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="669" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="669" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="669" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="690" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="690" y="327" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="690" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="690" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="690" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="690" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="690" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="711" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="711" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="711" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="711" y="365" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="711" y="384" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="711" y="403" width="17" height="17" rx="3" fill="#7ee787"/>
-<rect x="711" y="422" width="17" height="17" rx="3" fill="#3fb950"/>
-<rect x="732" y="308" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="732" y="327" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="732" y="346" width="17" height="17" rx="3" fill="#7ee787"/>
-<rect x="732" y="365" width="17" height="17" rx="3" fill="#3fb950"/>
-<rect x="732" y="384" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="732" y="403" width="17" height="17" rx="3" fill="#7ee787"/>
-<rect x="732" y="422" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="753" y="308" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="753" y="327" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="753" y="346" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="753" y="365" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="753" y="384" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="753" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="753" y="422" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="774" y="308" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="774" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="774" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="774" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="774" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="774" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="774" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="795" y="308" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="795" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="795" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="795" y="365" width="17" height="17" rx="3" fill="#1f4d33"/>
-<rect x="795" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="795" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="795" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="816" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="816" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="816" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="816" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="816" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="816" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="816" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="837" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="837" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="837" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="837" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="837" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="837" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="837" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="858" y="308" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="858" y="327" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="858" y="346" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="858" y="365" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="858" y="384" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="858" y="403" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="858" y="422" width="17" height="17" rx="3" fill="#24283b"/>
-<rect x="879" y="308" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="879" y="327" width="17" height="17" rx="3" fill="#3fb950"/>
-<rect x="879" y="346" width="17" height="17" rx="3" fill="#2e7d46"/>
-<rect x="879" y="365" width="17" height="17" rx="3" fill="#7ee787"/>
-<rect x="780" y="448" width="12" height="12" rx="2" fill="#24283b"/>
-<rect x="796" y="448" width="12" height="12" rx="2" fill="#1f4d33"/>
-<rect x="812" y="448" width="12" height="12" rx="2" fill="#2e7d46"/>
-<rect x="828" y="448" width="12" height="12" rx="2" fill="#3fb950"/>
-<rect x="844" y="448" width="12" height="12" rx="2" fill="#7ee787"/>
-<text x="772" y="458" text-anchor="end" font-size="10" fill="#565f89">Less</text>
-<text x="856" y="458" text-anchor="start" font-size="10" fill="#565f89">More</text>
-<line x1="24" y1="478" x2="896" y2="478" stroke="#2f334d"/>
-<text x="24" y="502" font-size="11" font-weight="700" letter-spacing="1.6" fill="#bb9af7">TECH STACK</text>
-<text x="24" y="531" font-size="10" font-weight="700" letter-spacing="1" fill="#565f89">BACKEND</text>
-<rect x="120" y="516" width="63" height="22" rx="11" fill="#3776AB" fill-opacity="0.14" stroke="#3776AB" stroke-opacity="0.7"/>
-<text x="151.5" y="531" text-anchor="middle" font-size="11.5" fill="#c0caf5">Python</text>
-<rect x="191" y="516" width="63" height="22" rx="11" fill="#2BA977" fill-opacity="0.14" stroke="#2BA977" stroke-opacity="0.7"/>
-<text x="222.5" y="531" text-anchor="middle" font-size="11.5" fill="#c0caf5">Django</text>
-<rect x="262" y="516" width="42" height="22" rx="11" fill="#ff1709" fill-opacity="0.14" stroke="#ff1709" stroke-opacity="0.7"/>
-<text x="283.0" y="531" text-anchor="middle" font-size="11.5" fill="#c0caf5">DRF</text>
-<rect x="312" y="516" width="56" height="22" rx="11" fill="#9aa5ce" fill-opacity="0.14" stroke="#9aa5ce" stroke-opacity="0.7"/>
-<text x="340.0" y="531" text-anchor="middle" font-size="11.5" fill="#c0caf5">Flask</text>
-<rect x="376" y="516" width="42" height="22" rx="11" fill="#d63aff" fill-opacity="0.14" stroke="#d63aff" stroke-opacity="0.7"/>
-<text x="397.0" y="531" text-anchor="middle" font-size="11.5" fill="#c0caf5">JWT</text>
-<text x="24" y="559" font-size="10" font-weight="700" letter-spacing="1" fill="#565f89">AI</text>
-<rect x="120" y="544" width="63" height="22" rx="11" fill="#8E75B2" fill-opacity="0.14" stroke="#8E75B2" stroke-opacity="0.7"/>
-<text x="151.5" y="559" text-anchor="middle" font-size="11.5" fill="#c0caf5">Gemini</text>
-<rect x="191" y="544" width="91" height="22" rx="11" fill="#4285F4" fill-opacity="0.14" stroke="#4285F4" stroke-opacity="0.7"/>
-<text x="236.5" y="559" text-anchor="middle" font-size="11.5" fill="#c0caf5">Google ADK</text>
-<rect x="290" y="544" width="42" height="22" rx="11" fill="#9aa5ce" fill-opacity="0.14" stroke="#9aa5ce" stroke-opacity="0.7"/>
-<text x="311.0" y="559" text-anchor="middle" font-size="11.5" fill="#c0caf5">MCP</text>
-<rect x="340" y="544" width="84" height="22" rx="11" fill="#7B6CF6" fill-opacity="0.14" stroke="#7B6CF6" stroke-opacity="0.7"/>
-<text x="382.0" y="559" text-anchor="middle" font-size="11.5" fill="#c0caf5">AI Agents</text>
-<rect x="432" y="544" width="49" height="22" rx="11" fill="#8B5CF6" fill-opacity="0.14" stroke="#8B5CF6" stroke-opacity="0.7"/>
-<text x="456.5" y="559" text-anchor="middle" font-size="11.5" fill="#c0caf5">LLMs</text>
-<rect x="489" y="544" width="146" height="22" rx="11" fill="#7B61FF" fill-opacity="0.14" stroke="#7B61FF" stroke-opacity="0.7"/>
-<text x="562.0" y="559" text-anchor="middle" font-size="11.5" fill="#c0caf5">Prompt Engineering</text>
-<text x="24" y="587" font-size="10" font-weight="700" letter-spacing="1" fill="#565f89">WEB &amp; DATA</text>
-<rect x="120" y="572" width="91" height="22" rx="11" fill="#F7DF1E" fill-opacity="0.14" stroke="#F7DF1E" stroke-opacity="0.7"/>
-<text x="165.5" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">JavaScript</text>
-<rect x="219" y="572" width="56" height="22" rx="11" fill="#61DAFB" fill-opacity="0.14" stroke="#61DAFB" stroke-opacity="0.7"/>
-<text x="247.0" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">React</text>
-<rect x="283" y="572" width="56" height="22" rx="11" fill="#E34F26" fill-opacity="0.14" stroke="#E34F26" stroke-opacity="0.7"/>
-<text x="311.0" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">HTML5</text>
-<rect x="347" y="572" width="49" height="22" rx="11" fill="#1572B6" fill-opacity="0.14" stroke="#1572B6" stroke-opacity="0.7"/>
-<text x="371.5" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">CSS3</text>
-<rect x="404" y="572" width="56" height="22" rx="11" fill="#4479A1" fill-opacity="0.14" stroke="#4479A1" stroke-opacity="0.7"/>
-<text x="432.0" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">MySQL</text>
-<rect x="468" y="572" width="91" height="22" rx="11" fill="#4F8FCB" fill-opacity="0.14" stroke="#4F8FCB" stroke-opacity="0.7"/>
-<text x="513.5" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">PostgreSQL</text>
-<rect x="567" y="572" width="63" height="22" rx="11" fill="#3d9bd1" fill-opacity="0.14" stroke="#3d9bd1" stroke-opacity="0.7"/>
-<text x="598.5" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">SQLite</text>
-<rect x="638" y="572" width="63" height="22" rx="11" fill="#F80000" fill-opacity="0.14" stroke="#F80000" stroke-opacity="0.7"/>
-<text x="669.5" y="587" text-anchor="middle" font-size="11.5" fill="#c0caf5">Oracle</text>
-<text x="24" y="615" font-size="10" font-weight="700" letter-spacing="1" fill="#565f89">TOOLS</text>
-<rect x="120" y="600" width="63" height="22" rx="11" fill="#5C3EE8" fill-opacity="0.14" stroke="#5C3EE8" stroke-opacity="0.7"/>
-<text x="151.5" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">OpenCV</text>
-<rect x="191" y="600" width="104" height="22" rx="11" fill="#4285F4" fill-opacity="0.14" stroke="#4285F4" stroke-opacity="0.7"/>
-<text x="243.0" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">Google Cloud</text>
-<rect x="303" y="600" width="42" height="22" rx="11" fill="#F05033" fill-opacity="0.14" stroke="#F05033" stroke-opacity="0.7"/>
-<text x="324.0" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">Git</text>
-<rect x="353" y="600" width="63" height="22" rx="11" fill="#9aa5ce" fill-opacity="0.14" stroke="#9aa5ce" stroke-opacity="0.7"/>
-<text x="384.5" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">GitHub</text>
-<rect x="424" y="600" width="118" height="22" rx="11" fill="#2088FF" fill-opacity="0.14" stroke="#2088FF" stroke-opacity="0.7"/>
-<text x="483.0" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">GitHub Actions</text>
-<rect x="550" y="600" width="56" height="22" rx="11" fill="#2496ED" fill-opacity="0.14" stroke="#2496ED" stroke-opacity="0.7"/>
-<text x="578.0" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">CI/CD</text>
-<rect x="614" y="600" width="70" height="22" rx="11" fill="#FF6C37" fill-opacity="0.14" stroke="#FF6C37" stroke-opacity="0.7"/>
-<text x="649.0" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">Postman</text>
-<rect x="692" y="600" width="56" height="22" rx="11" fill="#FCC624" fill-opacity="0.14" stroke="#FCC624" stroke-opacity="0.7"/>
-<text x="720.0" y="615" text-anchor="middle" font-size="11.5" fill="#c0caf5">Linux</text>
-<text x="896" y="634" text-anchor="end" font-size="10" fill="#e0af68">Token has no classic "repo" scope: private data may be missing</text>
+<rect x="0.5" y="0.5" width="919" height="667" rx="16" fill="none" stroke="#2f334d"/>
+<image href="data:image/png;base64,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" x="27" y="19" width="54" height="54" clip-path="url(#av)"/>
+<circle cx="54" cy="46" r="28" fill="none" stroke="url(#gname)" stroke-width="2"/>
+<text x="98" y="44" font-size="27" font-weight="700" fill="url(#gname)">Aryan Saini</text>
+<text x="98" y="66" font-size="13.5" fill="#9aa5ce">@aryaansaini  |  Python, Django &amp; AI Agents</text>
+<text x="896" y="38" text-anchor="end" font-size="11" fill="#6b739c">Joined 2023  |  2 followers</text>
+<text x="896" y="56" text-anchor="end" font-size="11" fill="#6b739c">Updated 16 Dec 2026, 05:11 IST</text>
+<rect x="24" y="92" width="432" height="184" rx="12" fill="#20222f" fill-opacity="0.75" stroke="#2f334d"/>
+<rect x="40" y="108" width="3" height="12" rx="1.5" fill="url(#gname)"/>
+<text x="50" y="118" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#bb9af7">ABOUT</text>
+<circle cx="46" cy="144" r="2.6" fill="#7aa2f7"/>
+<text x="58" y="148" font-size="13.5" fill="#c0caf5">B.Tech CSE, class of 2026</text>
+<circle cx="46" cy="166" r="2.6" fill="#7aa2f7"/>
+<text x="58" y="170" font-size="13.5" fill="#c0caf5">Building AI-powered multi-agent systems (Gemini, MCP)</text>
+<circle cx="46" cy="188" r="2.6" fill="#7aa2f7"/>
+<text x="58" y="192" font-size="13.5" fill="#c0caf5">3+ projects: Django, DRF, MySQL, OpenCV, Gemini API</text>
+<circle cx="46" cy="210" r="2.6" fill="#7aa2f7"/>
+<text x="58" y="214" font-size="13.5" fill="#c0caf5">Exploring Agentic AI, LLMs and Generative AI</text>
+<circle cx="46" cy="232" r="2.6" fill="#7aa2f7"/>
+<text x="58" y="236" font-size="13.5" fill="#c0caf5">Ask me about Python, Django, REST APIs, AI agents</text>
+<text x="44" y="262" font-size="12" font-style="italic" fill="#6b739c">"I don&#x27;t just learn technologies, I build products with them."</text>
+<rect x="472" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="486" y="92" width="72" height="3" rx="1.5" fill="#7aa2f7"/>
+<text x="522" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#7aa2f7">208</text>
+<text x="522" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">Contributions (1y)</text>
+<rect x="580" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="594" y="92" width="72" height="3" rx="1.5" fill="#9ece6a"/>
+<text x="630" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#9ece6a">165</text>
+<text x="630" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">Commits</text>
+<rect x="688" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="702" y="92" width="72" height="3" rx="1.5" fill="#bb9af7"/>
+<text x="738" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#bb9af7">28</text>
+<text x="738" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">Pull requests</text>
+<rect x="796" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="810" y="92" width="72" height="3" rx="1.5" fill="#7dcfff"/>
+<text x="846" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#7dcfff">2</text>
+<text x="846" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">PR reviews</text>
+<rect x="472" y="188" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="486" y="188" width="72" height="3" rx="1.5" fill="#ff9e64"/>
+<text x="522" y="233" text-anchor="middle" font-size="28" font-weight="700" fill="#ff9e64">15</text>
+<text x="522" y="255" text-anchor="middle" font-size="11" fill="#9aa5ce">Repositories</text>
+<rect x="580" y="188" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="594" y="188" width="72" height="3" rx="1.5" fill="#e0af68"/>
+<text x="630" y="233" text-anchor="middle" font-size="28" font-weight="700" fill="#e0af68">1</text>
+<text x="630" y="255" text-anchor="middle" font-size="11" fill="#9aa5ce">Stars</text>
+<rect x="688" y="188" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="702" y="188" width="72" height="3" rx="1.5" fill="#f7768e"/>
+<text x="738" y="233" text-anchor="middle" font-size="28" font-weight="700" fill="#f7768e">4d</text>
+<text x="738" y="255" text-anchor="middle" font-size="11" fill="#9aa5ce">Current streak</text>
+<rect x="796" y="188" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
+<rect x="810" y="188" width="72" height="3" rx="1.5" fill="#73daca"/>
+<text x="846" y="233" text-anchor="middle" font-size="28" font-weight="700" fill="#73daca">16d</text>
+<text x="846" y="255" text-anchor="middle" font-size="11" fill="#9aa5ce">Longest (1y)</text>
+<rect x="24" y="292" width="432" height="176" rx="12" fill="#20222f" fill-opacity="0.75" stroke="#2f334d"/>
+<rect x="40" y="308" width="3" height="12" rx="1.5" fill="url(#gname)"/>
+<text x="50" y="318" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#bb9af7">TOP LANGUAGES</text>
+<g clip-path="url(#lb)">
+<rect x="44.0" y="322" width="216.8" height="10" fill="#3572A5"/>
+<rect x="260.2" y="322" width="77.5" height="10" fill="#DA5B0B"/>
+<rect x="337.0" y="322" width="47.4" height="10" fill="#e34c26"/>
+<rect x="383.8" y="322" width="44.1" height="10" fill="#f1e05a"/>
+<rect x="427.3" y="322" width="9.0" height="10" fill="#663399"/>
+<rect x="435.7" y="322" width="0.9" height="10" fill="#384d54"/>
+</g>
+<circle cx="49" cy="354" r="5" fill="#3572A5"/>
+<text x="60" y="358" font-size="12.5" fill="#c0caf5">Python</text><text x="224" y="358" text-anchor="end" font-size="12" fill="#6b739c">55.2%</text>
+<circle cx="249" cy="354" r="5" fill="#DA5B0B"/>
+<text x="260" y="358" font-size="12.5" fill="#c0caf5">Jupyter Notebook</text><text x="424" y="358" text-anchor="end" font-size="12" fill="#6b739c">19.6%</text>
+<circle cx="49" cy="376" r="5" fill="#e34c26"/>
+<text x="60" y="380" font-size="12.5" fill="#c0caf5">HTML</text><text x="224" y="380" text-anchor="end" font-size="12" fill="#6b739c">11.9%</text>
+<circle cx="249" cy="376" r="5" fill="#f1e05a"/>
+<text x="260" y="380" font-size="12.5" fill="#c0caf5">JavaScript</text><text x="424" y="380" text-anchor="end" font-size="12" fill="#6b739c">11.1%</text>
+<circle cx="49" cy="398" r="5" fill="#663399"/>
+<text x="60" y="402" font-size="12.5" fill="#c0caf5">CSS</text><text x="224" y="402" text-anchor="end" font-size="12" fill="#6b739c">2.1%</text>
+<circle cx="249" cy="398" r="5" fill="#384d54"/>
+<text x="260" y="402" font-size="12.5" fill="#c0caf5">Dockerfile</text><text x="424" y="402" text-anchor="end" font-size="12" fill="#6b739c">0.1%</text>
+<line x1="44" y1="420" x2="436" y2="420" stroke="#2f334d"/>
+<text x="44" y="452" font-size="28" font-weight="700" fill="#9ece6a">26</text>
+<text x="92" y="451" font-size="12.5" fill="#9aa5ce">contributions in the last 30 days</text>
+<rect x="472" y="292" width="424" height="176" rx="12" fill="#20222f" fill-opacity="0.75" stroke="#2f334d"/>
+<rect x="488" y="308" width="3" height="12" rx="1.5" fill="url(#gname)"/>
+<text x="498" y="318" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#bb9af7">ACTIVITY (LAST 20 WEEKS)</text>
+<rect x="504" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="504" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="504" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="504" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="504" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="504" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="504" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="522" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="522" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="522" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="522" y="377" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="522" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="522" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="522" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="540" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="540" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="540" y="360" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="540" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="540" y="394" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="540" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="540" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="558" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="558" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="558" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="558" y="377" width="14" height="14" rx="3" fill="#3fb950"/>
+<rect x="558" y="394" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="558" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="558" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="576" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="576" y="343" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="576" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="576" y="377" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="576" y="394" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="576" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="576" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="594" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="594" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="594" y="360" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="594" y="377" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="594" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="594" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="594" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="612" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="612" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="612" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="612" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="612" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="612" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="612" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="630" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="630" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="630" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="630" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="630" y="394" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="630" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="630" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="648" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="648" y="343" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="648" y="360" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="648" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="648" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="648" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="648" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="666" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="666" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="666" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="666" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="666" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="666" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="666" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="684" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="684" y="343" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="684" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="684" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="684" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="684" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="684" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="702" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="702" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="702" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="702" y="377" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="702" y="394" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="702" y="411" width="14" height="14" rx="3" fill="#7ee787"/>
+<rect x="702" y="428" width="14" height="14" rx="3" fill="#3fb950"/>
+<rect x="720" y="326" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="720" y="343" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="720" y="360" width="14" height="14" rx="3" fill="#7ee787"/>
+<rect x="720" y="377" width="14" height="14" rx="3" fill="#3fb950"/>
+<rect x="720" y="394" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="720" y="411" width="14" height="14" rx="3" fill="#7ee787"/>
+<rect x="720" y="428" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="738" y="326" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="738" y="343" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="738" y="360" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="738" y="377" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="738" y="394" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="738" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="738" y="428" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="756" y="326" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="756" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="756" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="756" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="756" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="756" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="756" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="774" y="326" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="774" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="774" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="774" y="377" width="14" height="14" rx="3" fill="#1f4d33"/>
+<rect x="774" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="774" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="774" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="792" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="792" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="792" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="792" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="792" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="792" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="792" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="810" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="810" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="810" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="810" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="810" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="810" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="810" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="828" y="326" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="828" y="343" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="828" y="360" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="828" y="377" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="828" y="394" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="828" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="828" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
+<rect x="846" y="326" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="846" y="343" width="14" height="14" rx="3" fill="#3fb950"/>
+<rect x="846" y="360" width="14" height="14" rx="3" fill="#2e7d46"/>
+<rect x="846" y="377" width="14" height="14" rx="3" fill="#7ee787"/>
+<text x="492" y="354" text-anchor="middle" font-size="9" fill="#6b739c">M</text>
+<text x="492" y="388" text-anchor="middle" font-size="9" fill="#6b739c">W</text>
+<text x="492" y="422" text-anchor="middle" font-size="9" fill="#6b739c">F</text>
+<text x="752" y="455" text-anchor="end" font-size="10.5" fill="#6b739c">Less</text>
+<rect x="758" y="445" width="12" height="12" rx="2.5" fill="#2a2e42"/>
+<rect x="774" y="445" width="12" height="12" rx="2.5" fill="#1f4d33"/>
+<rect x="790" y="445" width="12" height="12" rx="2.5" fill="#2e7d46"/>
+<rect x="806" y="445" width="12" height="12" rx="2.5" fill="#3fb950"/>
+<rect x="822" y="445" width="12" height="12" rx="2.5" fill="#7ee787"/>
+<text x="842" y="455" font-size="10.5" fill="#6b739c">More</text>
+<rect x="24" y="484" width="872" height="158" rx="12" fill="#20222f" fill-opacity="0.75" stroke="#2f334d"/>
+<rect x="40" y="500" width="3" height="12" rx="1.5" fill="url(#gname)"/>
+<text x="50" y="510" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#bb9af7">TECH STACK</text>
+<text x="44" y="535" font-size="10.5" font-weight="700" letter-spacing="1" fill="#6b739c">BACKEND</text>
+<rect x="140" y="520" width="66" height="23" rx="11.5" fill="#3776AB" fill-opacity="0.15" stroke="#3776AB" stroke-opacity="0.75"/>
+<text x="173.0" y="535.5" text-anchor="middle" font-size="12" fill="#c0caf5">Python</text>
+<rect x="214" y="520" width="66" height="23" rx="11.5" fill="#2BA977" fill-opacity="0.15" stroke="#2BA977" stroke-opacity="0.75"/>
+<text x="247.0" y="535.5" text-anchor="middle" font-size="12" fill="#c0caf5">Django</text>
+<rect x="288" y="520" width="45" height="23" rx="11.5" fill="#ff4d4d" fill-opacity="0.15" stroke="#ff4d4d" stroke-opacity="0.75"/>
+<text x="310.5" y="535.5" text-anchor="middle" font-size="12" fill="#c0caf5">DRF</text>
+<rect x="341" y="520" width="59" height="23" rx="11.5" fill="#9aa5ce" fill-opacity="0.15" stroke="#9aa5ce" stroke-opacity="0.75"/>
+<text x="370.5" y="535.5" text-anchor="middle" font-size="12" fill="#c0caf5">Flask</text>
+<rect x="408" y="520" width="45" height="23" rx="11.5" fill="#d63aff" fill-opacity="0.15" stroke="#d63aff" stroke-opacity="0.75"/>
+<text x="430.5" y="535.5" text-anchor="middle" font-size="12" fill="#c0caf5">JWT</text>
+<text x="44" y="564" font-size="10.5" font-weight="700" letter-spacing="1" fill="#6b739c">AI</text>
+<rect x="140" y="549" width="66" height="23" rx="11.5" fill="#8E75B2" fill-opacity="0.15" stroke="#8E75B2" stroke-opacity="0.75"/>
+<text x="173.0" y="564.5" text-anchor="middle" font-size="12" fill="#c0caf5">Gemini</text>
+<rect x="214" y="549" width="94" height="23" rx="11.5" fill="#4285F4" fill-opacity="0.15" stroke="#4285F4" stroke-opacity="0.75"/>
+<text x="261.0" y="564.5" text-anchor="middle" font-size="12" fill="#c0caf5">Google ADK</text>
+<rect x="316" y="549" width="45" height="23" rx="11.5" fill="#9aa5ce" fill-opacity="0.15" stroke="#9aa5ce" stroke-opacity="0.75"/>
+<text x="338.5" y="564.5" text-anchor="middle" font-size="12" fill="#c0caf5">MCP</text>
+<rect x="369" y="549" width="87" height="23" rx="11.5" fill="#7B6CF6" fill-opacity="0.15" stroke="#7B6CF6" stroke-opacity="0.75"/>
+<text x="412.5" y="564.5" text-anchor="middle" font-size="12" fill="#c0caf5">AI Agents</text>
+<rect x="464" y="549" width="52" height="23" rx="11.5" fill="#8B5CF6" fill-opacity="0.15" stroke="#8B5CF6" stroke-opacity="0.75"/>
+<text x="490.0" y="564.5" text-anchor="middle" font-size="12" fill="#c0caf5">LLMs</text>
+<rect x="524" y="549" width="150" height="23" rx="11.5" fill="#7B61FF" fill-opacity="0.15" stroke="#7B61FF" stroke-opacity="0.75"/>
+<text x="599.0" y="564.5" text-anchor="middle" font-size="12" fill="#c0caf5">Prompt Engineering</text>
+<text x="44" y="593" font-size="10.5" font-weight="700" letter-spacing="1" fill="#6b739c">WEB &amp; DATA</text>
+<rect x="140" y="578" width="94" height="23" rx="11.5" fill="#F7DF1E" fill-opacity="0.15" stroke="#F7DF1E" stroke-opacity="0.75"/>
+<text x="187.0" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">JavaScript</text>
+<rect x="242" y="578" width="59" height="23" rx="11.5" fill="#61DAFB" fill-opacity="0.15" stroke="#61DAFB" stroke-opacity="0.75"/>
+<text x="271.5" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">React</text>
+<rect x="309" y="578" width="59" height="23" rx="11.5" fill="#E34F26" fill-opacity="0.15" stroke="#E34F26" stroke-opacity="0.75"/>
+<text x="338.5" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">HTML5</text>
+<rect x="376" y="578" width="52" height="23" rx="11.5" fill="#1572B6" fill-opacity="0.15" stroke="#1572B6" stroke-opacity="0.75"/>
+<text x="402.0" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">CSS3</text>
+<rect x="436" y="578" width="59" height="23" rx="11.5" fill="#4479A1" fill-opacity="0.15" stroke="#4479A1" stroke-opacity="0.75"/>
+<text x="465.5" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">MySQL</text>
+<rect x="503" y="578" width="94" height="23" rx="11.5" fill="#4F8FCB" fill-opacity="0.15" stroke="#4F8FCB" stroke-opacity="0.75"/>
+<text x="550.0" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">PostgreSQL</text>
+<rect x="605" y="578" width="66" height="23" rx="11.5" fill="#3d9bd1" fill-opacity="0.15" stroke="#3d9bd1" stroke-opacity="0.75"/>
+<text x="638.0" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">SQLite</text>
+<rect x="679" y="578" width="66" height="23" rx="11.5" fill="#F80000" fill-opacity="0.15" stroke="#F80000" stroke-opacity="0.75"/>
+<text x="712.0" y="593.5" text-anchor="middle" font-size="12" fill="#c0caf5">Oracle</text>
+<text x="44" y="622" font-size="10.5" font-weight="700" letter-spacing="1" fill="#6b739c">TOOLS</text>
+<rect x="140" y="607" width="66" height="23" rx="11.5" fill="#5C3EE8" fill-opacity="0.15" stroke="#5C3EE8" stroke-opacity="0.75"/>
+<text x="173.0" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">OpenCV</text>
+<rect x="214" y="607" width="108" height="23" rx="11.5" fill="#4285F4" fill-opacity="0.15" stroke="#4285F4" stroke-opacity="0.75"/>
+<text x="268.0" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Google Cloud</text>
+<rect x="330" y="607" width="45" height="23" rx="11.5" fill="#F05033" fill-opacity="0.15" stroke="#F05033" stroke-opacity="0.75"/>
+<text x="352.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Git</text>
+<rect x="383" y="607" width="66" height="23" rx="11.5" fill="#9aa5ce" fill-opacity="0.15" stroke="#9aa5ce" stroke-opacity="0.75"/>
+<text x="416.0" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">GitHub</text>
+<rect x="457" y="607" width="122" height="23" rx="11.5" fill="#2088FF" fill-opacity="0.15" stroke="#2088FF" stroke-opacity="0.75"/>
+<text x="518.0" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">GitHub Actions</text>
+<rect x="587" y="607" width="59" height="23" rx="11.5" fill="#2496ED" fill-opacity="0.15" stroke="#2496ED" stroke-opacity="0.75"/>
+<text x="616.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">CI/CD</text>
+<rect x="654" y="607" width="73" height="23" rx="11.5" fill="#FF6C37" fill-opacity="0.15" stroke="#FF6C37" stroke-opacity="0.75"/>
+<text x="690.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Postman</text>
+<rect x="735" y="607" width="59" height="23" rx="11.5" fill="#FCC624" fill-opacity="0.15" stroke="#FCC624" stroke-opacity="0.75"/>
+<text x="764.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Linux</text>
+<text x="896" y="656" text-anchor="end" font-size="10.5" fill="#e0af68">Token has no classic &quot;repo&quot; scope: private data is missing</text>
 </svg>
