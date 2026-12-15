@@ -37,11 +37,11 @@
 <text x="44" y="262" font-size="12" font-style="italic" fill="#6b739c">"I don&#x27;t just learn technologies, I build products with them."</text>
 <rect x="472" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="486" y="92" width="72" height="3" rx="1.5" fill="#7aa2f7"/>
-<text x="522" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#7aa2f7">209</text>
+<text x="522" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#7aa2f7">210</text>
 <text x="522" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">Contributions (1y)</text>
 <rect x="580" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="594" y="92" width="72" height="3" rx="1.5" fill="#9ece6a"/>
-<text x="630" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#9ece6a">166</text>
+<text x="630" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#9ece6a">167</text>
 <text x="630" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">Commits</text>
 <rect x="688" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="702" y="92" width="72" height="3" rx="1.5" fill="#bb9af7"/>
@@ -91,7 +91,7 @@
 <circle cx="249" cy="398" r="5" fill="#384d54"/>
 <text x="260" y="402" font-size="12.5" fill="#c0caf5">Dockerfile</text><text x="424" y="402" text-anchor="end" font-size="12" fill="#6b739c">0.1%</text>
 <line x1="44" y1="420" x2="436" y2="420" stroke="#2f334d"/>
-<text x="44" y="452" font-size="28" font-weight="700" fill="#9ece6a">27</text>
+<text x="44" y="452" font-size="28" font-weight="700" fill="#9ece6a">28</text>
 <text x="92" y="451" font-size="12.5" fill="#9aa5ce">contributions in the last 30 days</text>
 <rect x="472" y="292" width="424" height="176" rx="12" fill="#20222f" fill-opacity="0.75" stroke="#2f334d"/>
 <rect x="488" y="308" width="3" height="12" rx="1.5" fill="url(#gname)"/>
@@ -304,5 +304,5 @@
 <text x="690.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Postman</text>
 <rect x="735" y="607" width="59" height="23" rx="11.5" fill="#FCC624" fill-opacity="0.15" stroke="#FCC624" stroke-opacity="0.75"/>
 <text x="764.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Linux</text>
-<text x="896" y="656" text-anchor="end" font-size="10.5" fill="#e0af68">Token has no classic &quot;repo&quot; scope: private data is missing</text>
+<text x="896" y="656" text-anchor="end" font-size="10.5" fill="#e0af68">Private data missing: use a classic &quot;repo&quot; token and turn on &quot;Include private contributions&quot; in profile settings</text>
 </svg>
