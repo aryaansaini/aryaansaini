@@ -1,4 +1,4 @@
- ## 💫 About Me
+## 💫 About Me
 - 🎓 **B.Tech CSE | 2026**
 - 🤖 Building **AI-Powered Multi-Agent Systems** with Gemini & MCP
 - 🚀 Built **3+ Projects** using Django, DRF, MySQL, OpenCV & Gemini API
@@ -45,6 +45,16 @@
 
 ---
 
+## 📊 GitHub Stats
+
+<div align="center">
+
+<img src="./github-metrics.svg" alt="GitHub Metrics" width="100%" />
+
+</div>
+
+---
+
 ## 🤝 Let's Connect
 
 <div align="center">
@@ -55,25 +65,3 @@
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/1134350842611388446)
 
 </div>
-
----
-
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryaansaini&theme=tokyonight&v=1" alt="GitHub Stats" />
-
-<img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryaansaini&theme=tokyonight&v=1" alt="Top Languages" />
-
-<img height="140" src="https://streak-stats.demolab.com/?user=aryaansaini&theme=tokyonight&hide_border=true&v=1" alt="GitHub Streak" />
-
-</div>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=aryaansaini&style=flat&color=blue" />
-</p>
-
-
-
-
