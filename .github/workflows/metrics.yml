@@ -37,5 +37,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add github-metrics.svg
+          # cache-bust the image in README so GitHub never shows a stale card
+          sed -i -E 's#github-metrics\.svg(\?v=[0-9]+)?#github-metrics.svg?v=${{ github.run_number }}#g' README.md
+          git add github-metrics.svg README.md
           git diff --cached --quiet || (git commit -m "chore: update profile card [skip ci]" && git push)
