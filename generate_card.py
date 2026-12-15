@@ -281,7 +281,7 @@ def build(user, avatar, scopes=None, scraped=None):
     elif used_scrape:
         note, col = 'Contribution totals include private. Commit/PR tiles are public-only until a classic "repo" token is used', "#e0af68"
     else:
-        note, col = 'Token has no classic "repo" scope: private data is missing', "#e0af68"
+        note, col = 'Private data missing: use a classic "repo" token and turn on "Include private contributions" in profile settings', "#e0af68"
     a(f'<text x="{W-24}" y="{H-12}" text-anchor="end" font-size="10.5" fill="{col}">{escape(note)}</text>')
     a('</svg>')
     return "\n".join(o)
@@ -294,4 +294,3 @@ if __name__ == "__main__":
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(svg)
     print("wrote", OUT, len(svg), "bytes")
-    
