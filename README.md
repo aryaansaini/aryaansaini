@@ -59,18 +59,47 @@
 ---
 
 
-## 📊 GitHub Stats
+name: GitHub Metrics
 
-<div align="center">
+on:
+  schedule:
+    - cron: "0 */6 * * *"   # every 6 hours
+  workflow_dispatch:         # manual run button in the Actions tab
+  push:
+    branches: [main]
 
-<img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=aryaansaini&theme=tokyonight" alt="GitHub Stats" />
+permissions:
+  contents: write
 
-<img height="140" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryaansaini&theme=tokyonight" alt="Top Languages" />
+concurrency:
+  group: metrics
+  cancel-in-progress: true
 
-<img height="140" src="https://streak-stats.demolab.com/?user=aryaansaini&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-</div>
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=aryaansaini&style=flat&color=blue" />
-</p>
+jobs:
+  github-metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate main stats card
+        uses: lowlighter/metrics@latest
+        with:
+          token: ${{ secrets.METRICS_TOKEN }}
+          user: aryaansaini
+          template: classic
+          filename: github-metrics.svg
+          output_action: commit
+          committer_branch: main
+          commit_message: "chore: update github metrics [skip ci]"
+          base: header, activity, community, repositories, metadata
+          config_timezone: Asia/Kolkata
+          plugin_lines: yes
+          plugin_languages: yes
+          plugin_languages_sections: most-used
+          plugin_languages_details: bytes-size, percentage
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          plugin_streak: yes
+          plugin_streak_days: 365
+          plugin_achievements: no
+          # Include private repo activity (shown only as counts, no repo names)
+          commits_authoring: aryaansaini
+          
