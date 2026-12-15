@@ -58,6 +58,23 @@ def fetch():
     return data["data"]["user"]
 
 
+def token_info():
+    """Returns (login, scopes list or None) from the REST API; prints diagnostics for the Action log."""
+    token = os.environ.get("GH_TOKEN", "")
+    req = urllib.request.Request("https://api.github.com/user", headers={
+        "Authorization": f"bearer {token}", "User-Agent": "profile-card"})
+    try:
+        with urllib.request.urlopen(req, timeout=30) as r:
+            scopes = r.headers.get("X-OAuth-Scopes")
+            login = json.load(r).get("login")
+    except Exception as exc:
+        print("token check failed:", exc)
+        return None, None
+    lst = [x.strip() for x in scopes.split(",") if x.strip()] if scopes is not None else None
+    print("token owner:", login, "| scopes:", lst if lst is not None else "(fine-grained token: no scopes header)")
+    return login, lst
+
+
 def avatar_b64(url):
     try:
         with urllib.request.urlopen(url + ("&" if "?" in url else "?") + "s=120", timeout=30) as r:
@@ -87,11 +104,17 @@ def short(n):
     return f"{n/1000:.1f}k" if n >= 10000 else f"{n:,}"
 
 
-def build(user, avatar):
+def build(user, avatar, scopes=None):
     cc = user["contributionsCollection"]
     cal = cc["contributionCalendar"]
     days = [d for w in cal["weeks"] for d in w["contributionDays"]]
     cur, longest = streaks(days)
+    hidden = cc.get("restrictedContributionsCount", 0)
+    parts = (cc["totalCommitContributions"] + cc["totalPullRequestContributions"]
+             + cc["totalIssueContributions"] + cc["totalPullRequestReviewContributions"] + hidden)
+    total_contrib = max(cal["totalContributions"], parts)
+    last30 = sum(d["contributionCount"] for d in days[-30:])
+    print(f"calendar={cal['totalContributions']} parts={parts} restricted={hidden} last30={last30}")
     repos = user["repositories"]["nodes"]
     stars = sum(r["stargazerCount"] for r in repos)
     langs = {}
@@ -104,7 +127,7 @@ def build(user, avatar):
     name = user["name"] or user["login"]
     today = dt.datetime.now(dt.timezone.utc).strftime("%d %b %Y")
 
-    W, H, X0, X1 = 920, 596, 24, 480
+    W, H, X0, X1 = 920, 648, 24, 480
     o = []
     a = o.append
     a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">')
@@ -140,7 +163,7 @@ def build(user, avatar):
     # stats grid
     head(X1, 114, "STATS")
     stats = [
-        (short(cal["totalContributions"]), "Contributions (1y)"), (short(cc["totalCommitContributions"]), "Commits"),
+        (short(total_contrib), "Contributions (1y)"), (short(cc["totalCommitContributions"]), "Commits"),
         (short(cc["totalPullRequestContributions"]), "Pull requests"), (short(cc["totalPullRequestReviewContributions"]), "PR reviews"),
         (short(user["repositories"]["totalCount"]), "Repositories"), (short(stars), "Stars"),
         (f"{cur}d", "Current streak"), (f"{longest}d", "Longest (1y)"),
@@ -168,26 +191,31 @@ def build(user, avatar):
         a(f'<text x="{lx+16}" y="{ly}" font-size="12" fill="{C["text"]}">{escape(n)}</text>'
           f'<text x="{lx+200}" y="{ly}" text-anchor="end" font-size="12" fill="{C["muted"]}">{size*100/total:.1f}%</text>')
 
-    # heatmap (last 30 weeks)
-    head(X1, 296, "ACTIVITY (LAST 30 WEEKS)")
-    weeks = cal["weeks"][-30:]
+    # last 30 days highlight
+    a(f'<text x="{X0}" y="428" font-size="26" font-weight="700" fill="{C["text"]}">{last30}</text>')
+    a(f'<text x="{X0+14+len(str(last30))*15}" y="428" font-size="12" fill="{C["mid"]}">contributions in the last 30 days</text>')
+
+    # heatmap (last 20 weeks, larger cells)
+    head(X1, 296, "ACTIVITY (LAST 20 WEEKS)")
+    weeks = cal["weeks"][-20:]
     mx = max([d["contributionCount"] for w in weeks for d in w["contributionDays"]] + [1])
     scale = ["#24283b", "#1f4d33", "#2e7d46", "#3fb950", "#7ee787"]
     for wi, w in enumerate(weeks):
         for di, d in enumerate(w["contributionDays"]):
             c = d["contributionCount"]
-            lvl = 0 if c == 0 else 1 + min(3, int(3 * (c - 1) / max(mx - 1, 1) + 0.0001) if mx > 1 else 3)
-            a(f'<rect x="{X1+wi*14}" y="{308+di*13}" width="10" height="10" rx="2" fill="{scale[lvl]}"/>')
+            r = c / mx
+            lvl = 0 if c == 0 else 1 if r <= 0.25 else 2 if r <= 0.5 else 3 if r <= 0.75 else 4
+            a(f'<rect x="{X1+wi*21}" y="{308+di*19}" width="17" height="17" rx="3" fill="{scale[lvl]}"/>')
     for i, col in enumerate(scale):
-        a(f'<rect x="{X1+300+i*14}" y="404" width="10" height="10" rx="2" fill="{col}"/>')
-    a(f'<text x="{X1+292}" y="413" text-anchor="end" font-size="10" fill="{C["muted"]}">Less</text>')
-    a(f'<text x="{X1+376}" y="413" font-size="10" fill="{C["muted"]}">More</text>')
+        a(f'<rect x="{X1+300+i*16}" y="448" width="12" height="12" rx="2" fill="{col}"/>')
+    a(f'<text x="{X1+292}" y="458" text-anchor="end" font-size="10" fill="{C["muted"]}">Less</text>')
+    a(f'<text x="{X1+376}" y="458" text-anchor="start" font-size="10" fill="{C["muted"]}">More</text>')
 
     # tech stack
-    a(f'<line x1="24" y1="432" x2="{W-24}" y2="432" stroke="{C["border"]}"/>')
-    head(X0, 456, "TECH STACK")
+    a(f'<line x1="24" y1="478" x2="{W-24}" y2="478" stroke="{C["border"]}"/>')
+    head(X0, 502, "TECH STACK")
     for r, (label, items) in enumerate(STACK):
-        y = 470 + r * 20 + r * 8
+        y = 516 + r * 28
         a(f'<text x="{X0}" y="{y+15}" font-size="10" font-weight="700" letter-spacing="1" fill="{C["muted"]}">{escape(label)}</text>')
         x = 120
         for text, col in items:
@@ -195,16 +223,21 @@ def build(user, avatar):
             a(f'<rect x="{x}" y="{y}" width="{w}" height="22" rx="11" fill="{col}" fill-opacity="0.14" stroke="{col}" stroke-opacity="0.7"/>')
             a(f'<text x="{x+w/2}" y="{y+15}" text-anchor="middle" font-size="11.5" fill="{C["text"]}">{escape(text)}</text>')
             x += w + 8
-    hidden = cc.get("restrictedContributionsCount", 0)
-    note = "Includes private contributions (counts only)" + (f" - {hidden} hidden by GitHub" if hidden else "")
-    a(f'<text x="{W-24}" y="{H-12}" text-anchor="end" font-size="10" fill="{C["muted"]}">{escape(note)}</text>')
+
+    missing = (scopes is None and bool(os.environ.get("GH_TOKEN"))) or (scopes is not None and "repo" not in scopes)
+    if missing:
+        a(f'<text x="{W-24}" y="{H-14}" text-anchor="end" font-size="10" fill="#e0af68">Token has no classic "repo" scope: private data may be missing</text>')
+    else:
+        note = "Includes private contributions (counts only)" + (f" - {hidden} extra hidden by GitHub" if hidden else "")
+        a(f'<text x="{W-24}" y="{H-14}" text-anchor="end" font-size="10" fill="{C["muted"]}">{escape(note)}</text>')
     a('</svg>')
     return "\n".join(o)
 
 
 if __name__ == "__main__":
+    _, scopes = token_info()
     u = fetch()
-    svg = build(u, avatar_b64(u["avatarUrl"]))
+    svg = build(u, avatar_b64(u["avatarUrl"]), scopes)
     with open(OUT, "w", encoding="utf-8") as f:
         f.write(svg)
     print("wrote", OUT, len(svg), "bytes")
