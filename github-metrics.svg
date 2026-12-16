@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="920" height="668" viewBox="0 0 920 668" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="686" viewBox="0 0 920 686" font-family="'Segoe UI',Ubuntu,'Helvetica Neue',Arial,sans-serif">
 <title>Aryan Saini - GitHub profile card</title>
 <defs>
 <linearGradient id="gname" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7aa2f7"/><stop offset="1" stop-color="#bb9af7"/></linearGradient>
@@ -6,21 +6,21 @@
 <linearGradient id="gbg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1a1b27"/><stop offset="1" stop-color="#14151f"/></linearGradient>
 <radialGradient id="glow1" cx="0.1" cy="0" r="0.6"><stop offset="0" stop-color="#7aa2f7" stop-opacity="0.18"/><stop offset="1" stop-color="#7aa2f7" stop-opacity="0"/></radialGradient>
 <radialGradient id="glow2" cx="0.95" cy="0" r="0.5"><stop offset="0" stop-color="#bb9af7" stop-opacity="0.16"/><stop offset="1" stop-color="#bb9af7" stop-opacity="0"/></radialGradient>
-<clipPath id="card"><rect width="920" height="668" rx="16"/></clipPath>
+<clipPath id="card"><rect width="920" height="686" rx="16"/></clipPath>
 <clipPath id="av"><circle cx="54" cy="46" r="27"/></clipPath>
 <clipPath id="lb"><rect x="44" y="322" width="392" height="10" rx="5"/></clipPath>
 </defs>
 <g clip-path="url(#card)">
-<rect width="920" height="668" fill="url(#gbg)"/><rect width="920" height="260" fill="url(#glow1)"/><rect width="920" height="260" fill="url(#glow2)"/>
+<rect width="920" height="686" fill="url(#gbg)"/><rect width="920" height="260" fill="url(#glow1)"/><rect width="920" height="260" fill="url(#glow2)"/>
 <rect width="920" height="4" fill="url(#gbar)"/>
 </g>
-<rect x="0.5" y="0.5" width="919" height="667" rx="16" fill="none" stroke="#2f334d"/>
+<rect x="0.5" y="0.5" width="919" height="685" rx="16" fill="none" stroke="#2f334d"/>
 <image href="data:image/png;base64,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" x="27" y="19" width="54" height="54" clip-path="url(#av)"/>
 <circle cx="54" cy="46" r="28" fill="none" stroke="url(#gname)" stroke-width="2"/>
 <text x="98" y="44" font-size="27" font-weight="700" fill="url(#gname)">Aryan Saini</text>
 <text x="98" y="66" font-size="13.5" fill="#9aa5ce">@aryaansaini  |  Python, Django &amp; AI Agents</text>
 <text x="896" y="38" text-anchor="end" font-size="11" fill="#6b739c">Joined 2023  |  2 followers</text>
-<text x="896" y="56" text-anchor="end" font-size="11" fill="#6b739c">Updated 16 Dec 2026, 05:17 IST</text>
+<text x="896" y="56" text-anchor="end" font-size="11" fill="#6b739c">Updated 16 Dec 2026, 05:31 IST</text>
 <rect x="24" y="92" width="432" height="184" rx="12" fill="#20222f" fill-opacity="0.75" stroke="#2f334d"/>
 <rect x="40" y="108" width="3" height="12" rx="1.5" fill="url(#gname)"/>
 <text x="50" y="118" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#bb9af7">ABOUT</text>
@@ -37,11 +37,11 @@
 <text x="44" y="262" font-size="12" font-style="italic" fill="#6b739c">"I don&#x27;t just learn technologies, I build products with them."</text>
 <rect x="472" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="486" y="92" width="72" height="3" rx="1.5" fill="#7aa2f7"/>
-<text x="522" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#7aa2f7">210</text>
+<text x="522" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#7aa2f7">211</text>
 <text x="522" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">Contributions (1y)</text>
 <rect x="580" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="594" y="92" width="72" height="3" rx="1.5" fill="#9ece6a"/>
-<text x="630" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#9ece6a">167</text>
+<text x="630" y="137" text-anchor="middle" font-size="28" font-weight="700" fill="#9ece6a">168</text>
 <text x="630" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">Commits</text>
 <rect x="688" y="92" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="702" y="92" width="72" height="3" rx="1.5" fill="#bb9af7"/>
@@ -53,7 +53,7 @@
 <text x="846" y="159" text-anchor="middle" font-size="11" fill="#9aa5ce">PR reviews</text>
 <rect x="472" y="188" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="486" y="188" width="72" height="3" rx="1.5" fill="#ff9e64"/>
-<text x="522" y="233" text-anchor="middle" font-size="28" font-weight="700" fill="#ff9e64">15</text>
+<text x="522" y="233" text-anchor="middle" font-size="28" font-weight="700" fill="#ff9e64">17</text>
 <text x="522" y="255" text-anchor="middle" font-size="11" fill="#9aa5ce">Repositories</text>
 <rect x="580" y="188" width="100" height="88" rx="12" fill="#242738" stroke="#2f334d"/>
 <rect x="594" y="188" width="72" height="3" rx="1.5" fill="#e0af68"/>
@@ -71,27 +71,27 @@
 <rect x="40" y="308" width="3" height="12" rx="1.5" fill="url(#gname)"/>
 <text x="50" y="318" font-size="11.5" font-weight="700" letter-spacing="1.6" fill="#bb9af7">TOP LANGUAGES</text>
 <g clip-path="url(#lb)">
-<rect x="44.0" y="322" width="216.8" height="10" fill="#3572A5"/>
-<rect x="260.2" y="322" width="77.5" height="10" fill="#DA5B0B"/>
-<rect x="337.0" y="322" width="47.4" height="10" fill="#e34c26"/>
-<rect x="383.8" y="322" width="44.1" height="10" fill="#f1e05a"/>
-<rect x="427.3" y="322" width="9.0" height="10" fill="#663399"/>
-<rect x="435.7" y="322" width="0.9" height="10" fill="#384d54"/>
+<rect x="44.0" y="322" width="156.4" height="10" fill="#e34c26"/>
+<rect x="199.8" y="322" width="138.1" height="10" fill="#3572A5"/>
+<rect x="337.2" y="322" width="58.8" height="10" fill="#DA5B0B"/>
+<rect x="395.5" y="322" width="28.8" height="10" fill="#f1e05a"/>
+<rect x="423.6" y="322" width="12.8" height="10" fill="#663399"/>
+<rect x="435.8" y="322" width="0.8" height="10" fill="#384d54"/>
 </g>
-<circle cx="49" cy="354" r="5" fill="#3572A5"/>
-<text x="60" y="358" font-size="12.5" fill="#c0caf5">Python</text><text x="224" y="358" text-anchor="end" font-size="12" fill="#6b739c">55.2%</text>
-<circle cx="249" cy="354" r="5" fill="#DA5B0B"/>
-<text x="260" y="358" font-size="12.5" fill="#c0caf5">Jupyter Notebook</text><text x="424" y="358" text-anchor="end" font-size="12" fill="#6b739c">19.6%</text>
-<circle cx="49" cy="376" r="5" fill="#e34c26"/>
-<text x="60" y="380" font-size="12.5" fill="#c0caf5">HTML</text><text x="224" y="380" text-anchor="end" font-size="12" fill="#6b739c">11.9%</text>
+<circle cx="49" cy="354" r="5" fill="#e34c26"/>
+<text x="60" y="358" font-size="12.5" fill="#c0caf5">HTML</text><text x="224" y="358" text-anchor="end" font-size="12" fill="#6b739c">39.7%</text>
+<circle cx="249" cy="354" r="5" fill="#3572A5"/>
+<text x="260" y="358" font-size="12.5" fill="#c0caf5">Python</text><text x="424" y="358" text-anchor="end" font-size="12" fill="#6b739c">35.1%</text>
+<circle cx="49" cy="376" r="5" fill="#DA5B0B"/>
+<text x="60" y="380" font-size="12.5" fill="#c0caf5">Jupyter Notebook</text><text x="224" y="380" text-anchor="end" font-size="12" fill="#6b739c">14.9%</text>
 <circle cx="249" cy="376" r="5" fill="#f1e05a"/>
-<text x="260" y="380" font-size="12.5" fill="#c0caf5">JavaScript</text><text x="424" y="380" text-anchor="end" font-size="12" fill="#6b739c">11.1%</text>
+<text x="260" y="380" font-size="12.5" fill="#c0caf5">JavaScript</text><text x="424" y="380" text-anchor="end" font-size="12" fill="#6b739c">7.2%</text>
 <circle cx="49" cy="398" r="5" fill="#663399"/>
-<text x="60" y="402" font-size="12.5" fill="#c0caf5">CSS</text><text x="224" y="402" text-anchor="end" font-size="12" fill="#6b739c">2.1%</text>
+<text x="60" y="402" font-size="12.5" fill="#c0caf5">CSS</text><text x="224" y="402" text-anchor="end" font-size="12" fill="#6b739c">3.1%</text>
 <circle cx="249" cy="398" r="5" fill="#384d54"/>
-<text x="260" y="402" font-size="12.5" fill="#c0caf5">Dockerfile</text><text x="424" y="402" text-anchor="end" font-size="12" fill="#6b739c">0.1%</text>
+<text x="260" y="402" font-size="12.5" fill="#c0caf5">Dockerfile</text><text x="424" y="402" text-anchor="end" font-size="12" fill="#6b739c">0.0%</text>
 <line x1="44" y1="420" x2="436" y2="420" stroke="#2f334d"/>
-<text x="44" y="452" font-size="28" font-weight="700" fill="#9ece6a">28</text>
+<text x="44" y="452" font-size="28" font-weight="700" fill="#9ece6a">29</text>
 <text x="92" y="451" font-size="12.5" fill="#9aa5ce">contributions in the last 30 days</text>
 <rect x="472" y="292" width="424" height="176" rx="12" fill="#20222f" fill-opacity="0.75" stroke="#2f334d"/>
 <rect x="488" y="308" width="3" height="12" rx="1.5" fill="url(#gname)"/>
@@ -183,7 +183,7 @@
 <rect x="720" y="326" width="14" height="14" rx="3" fill="#1f4d33"/>
 <rect x="720" y="343" width="14" height="14" rx="3" fill="#1f4d33"/>
 <rect x="720" y="360" width="14" height="14" rx="3" fill="#7ee787"/>
-<rect x="720" y="377" width="14" height="14" rx="3" fill="#3fb950"/>
+<rect x="720" y="377" width="14" height="14" rx="3" fill="#2e7d46"/>
 <rect x="720" y="394" width="14" height="14" rx="3" fill="#1f4d33"/>
 <rect x="720" y="411" width="14" height="14" rx="3" fill="#7ee787"/>
 <rect x="720" y="428" width="14" height="14" rx="3" fill="#1f4d33"/>
@@ -230,7 +230,7 @@
 <rect x="828" y="411" width="14" height="14" rx="3" fill="#2a2e42"/>
 <rect x="828" y="428" width="14" height="14" rx="3" fill="#2a2e42"/>
 <rect x="846" y="326" width="14" height="14" rx="3" fill="#2e7d46"/>
-<rect x="846" y="343" width="14" height="14" rx="3" fill="#3fb950"/>
+<rect x="846" y="343" width="14" height="14" rx="3" fill="#2e7d46"/>
 <rect x="846" y="360" width="14" height="14" rx="3" fill="#1f4d33"/>
 <rect x="846" y="377" width="14" height="14" rx="3" fill="#7ee787"/>
 <text x="492" y="354" text-anchor="middle" font-size="9" fill="#6b739c">M</text>
@@ -304,5 +304,5 @@
 <text x="690.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Postman</text>
 <rect x="735" y="607" width="59" height="23" rx="11.5" fill="#FCC624" fill-opacity="0.15" stroke="#FCC624" stroke-opacity="0.75"/>
 <text x="764.5" y="622.5" text-anchor="middle" font-size="12" fill="#c0caf5">Linux</text>
-<text x="896" y="656" text-anchor="end" font-size="10.5" fill="#e0af68">Private data missing: use a classic &quot;repo&quot; token and turn on &quot;Include private contributions&quot; in profile settings</text>
+<text x="896" y="674" text-anchor="end" font-size="10.5" fill="#6b739c">Includes private contributions (counts only, no repo names)</text>
 </svg>

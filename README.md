@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./github-metrics.svg?v=10" alt="Aryan Saini - GitHub profile card" width="100%" />
+<img src="./github-metrics.svg?v=11" alt="Aryan Saini - GitHub profile card" width="100%" />
 
 <br/>
 
