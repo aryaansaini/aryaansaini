@@ -163,7 +163,7 @@ def build(user, avatar, scopes=None, scraped=None):
     name = user["name"] or user["login"]
     now = dt.datetime.now(IST).strftime("%d %b %Y, %H:%M IST")
 
-    W, H, X0, X1 = 920, 668, 24, 472
+    W, H, X0, X1 = 920, 686, 24, 472
     o = []
     a = o.append
     a(f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" font-family="{FONT}">')
@@ -276,13 +276,20 @@ def build(user, avatar, scopes=None, scraped=None):
 
     # footnote
     has_repo = scopes is not None and "repo" in scopes
+    diag = None
     if has_repo:
         note, col = "Includes private contributions (counts only, no repo names)", C["muted"]
     elif used_scrape:
         note, col = 'Contribution totals include private. Commit/PR tiles are public-only until a classic "repo" token is used', "#e0af68"
     else:
         note, col = 'Private data missing: use a classic "repo" token and turn on "Include private contributions" in profile settings', "#e0af68"
-    a(f'<text x="{W-24}" y="{H-12}" text-anchor="end" font-size="10.5" fill="{col}">{escape(note)}</text>')
+    if not has_repo:
+        sc = "fine-grained or unknown" if scopes is None else (", ".join(scopes) or "none")
+        pub = scraped["totalContributions"] if scraped else "n/a"
+        diag = f"debug: token scopes = {sc} | public profile calendar = {pub} | api calendar = {cc['contributionCalendar']['totalContributions']}"
+    a(f'<text x="{W-24}" y="{H-26 if diag else H-12}" text-anchor="end" font-size="10.5" fill="{col}">{escape(note)}</text>')
+    if diag:
+        a(f'<text x="{W-24}" y="{H-12}" text-anchor="end" font-size="10" fill="{C["muted"]}">{escape(diag)}</text>')
     a('</svg>')
     return "\n".join(o)
 
